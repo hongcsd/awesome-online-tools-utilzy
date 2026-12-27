@@ -5178,6 +5178,14 @@
     "featured": false
   },
   {
+    "name": "Subwoofer Bass Simulator",
+    "url": "https://subwooferbasssimulator.com/",
+    "description": "Generate 20Hz-200Hz bass tones, logarithmic sweeps, and 808 pulses locally via Web Audio API with a soft limiter to test speakers and car subwoofers.",
+    "category": "Audio Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Hindi Tools",
     "description": "Free Hinglish tools for India: background remover, photo enhancer, resume builder, GST invoice maker and passport photo maker, without signup or watermark.",
     "featured": false,
