@@ -6088,5 +6088,13 @@
     "pricing": "Free",
     "description": "Free no-login browser tools for dog and cat parents, including printable lost-pet posters, feeding calculators, age charts and sourced food-safety guides.",
     "featured": false
+  },
+  {
+    "name": "Eyebrow Simulator Game - Photo Brow Try-On",
+    "url": "https://eyebrowsimulatorgame.com/eyebrow-shape-try-on",
+    "category": "Image Tools",
+    "pricing": "Free",
+    "description": "100% browser-local zero-upload photo eyebrow shape simulator for testing 6 brow shapes and 5 natural shades on studio models or your own local selfie, with split-view comparison and 6-shape voting grid PNG export.",
+    "featured": false
   }
 ]
